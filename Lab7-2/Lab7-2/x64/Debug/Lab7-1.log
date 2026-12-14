@@ -1,0 +1,4 @@
+﻿  Lab7-2.cpp
+D:\Phatchara\OpenGL\Lab7-2\Lab7-2.cpp(183,17): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+D:\Phatchara\OpenGL\Lab7-2\Lab7-2.cpp(104,28): warning C4101: 'texture2': unreferenced local variable
+  Lab7-1.vcxproj -> D:\Phatchara\OpenGL\Lab7-2\x64\Debug\Lab7-2.exe
