@@ -1,0 +1,4 @@
+﻿  glad.c
+  Lab9-5.cpp
+D:\Phatchara\OpenGL\Lab9-5\Lab9-5.cpp(151,28): warning C4101: 'texture2': unreferenced local variable
+  Lab9-1.vcxproj -> D:\Phatchara\OpenGL\Lab9-5\x64\Debug\Lab9-5.exe
